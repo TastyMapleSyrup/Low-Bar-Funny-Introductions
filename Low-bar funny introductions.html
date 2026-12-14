@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Low-bar funny introductions</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Fredoka (chunky cartoon display) & Nunito (clean playful body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,600;0,700;0,800;1,700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ink: #1e1e2e;
+      --cream: #fff9eb;
+      --yellow: #ffd43b;
+      --coral: #ff6b6b;
+      --sky: #4dabf7;
+      --mint: #51cf66;
+      --purple: #b197fc;
+      --orange: #ffa94d;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      /* Subtle comic halftone dot pattern */
+      background-image: radial-gradient(#e5dcc5 1.75px, transparent 1.75px);
+      background-size: 22px 22px;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-comic {
+      font-family: 'Fredoka', sans-serif;
+      letter-spacing: 0.01em;
+    }
+
+    /* Core Cartoon Border & Hard Offset Shadow Utilities */
+    .toon-box {
+      border: 3px solid var(--ink);
+      box-shadow: 5px 5px 0px var(--ink);
+      transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.14s ease;
+    }
+
+    .toon-box-lg {
+      border: 3.5px solid var(--ink);
+      box-shadow: 8px 8px 0px var(--ink);
+    }
+
+    .toon-box-sm {
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0px var(--ink);
+    }
+
+    .toon-btn {
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0px var(--ink);
+      transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .toon-btn:hover {
+      transform: translate(-1.5px, -1.5px);
+      box-shadow: 5.5px 5.5px 0px var(--ink);
+    }
+
+    .toon-btn:active {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0px var(--ink);
+    }
+
+    .toon-card:hover {
+      transform: translate(-2px, -3px);
+      box-shadow: 7px 8px 0px var(--ink);
+    }
+
+    /* Speech Bubble Tail */
+    .speech-bubble {
+      position: relative;
+      background: #ffffff;
+      border: 3px solid var(--ink);
+      border-radius: 20px;
+      box-shadow: 4px 4px 0px var(--ink);
+    }
+
+    .speech-bubble::after {
+      content: '';
+      position: absolute;
+      bottom: -14px;
+      left: 28px;
+      border-width: 14px 14px 0 0;
+      border-style: solid;
+      border-color: var(--ink) transparent transparent transparent;
+    }
+
+    .speech-bubble::before {
+      content: '';
+      position: absolute;
+      bottom: -9px;
+      left: 30px;
+      border-width: 11px 11px 0 0;
+      border-style: solid;
+      border-color: #ffffff transparent transparent transparent;
+      z-index: 1;
+    }
+
+    /* Styled Placeholder Badges (Static Display) */
+    .placeholder-chip {
+      display: inline-block;
+      padding: 0px 8px;
+      margin: 1px 2px;
+      border-radius: 10px;
+      border: 2px dashed var(--ink);
+      background-color: #fff3bf;
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--cream);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--yellow);
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-16 selection:bg-[#ffd43b] selection:text-[#1e1e2e]">
+
+  <!-- Top Decorative Comic Header -->
+  <header class="max-w-6xl mx-auto pt-6 sm:pt-10 px-4 sm:px-6">
+    <div class="bg-[#ffd43b] toon-box-lg rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+      <!-- Playful corner stars/shapes -->
+      <div class="hidden sm:flex items-center justify-center w-14 h-14 bg-[#ff6b6b] toon-box-sm rounded-full absolute -top-3 -right-3 rotate-12 text-2xl font-comic font-bold">
+        ★
+      </div>
+      <div class="hidden md:flex items-center justify-center px-3 py-1 bg-[#4dabf7] toon-box-sm rounded-xl absolute top-5 right-14 -rotate-3 text-xs font-extrabold uppercase tracking-wider">
+        20 Certified Roasts
+      </div>
+
+      <div class="max-w-4xl">
+        <h1 class="text-3xl sm:text-5xl md:text-6xl font-bold text-[#1e1e2e] leading-tight tracking-tight">
+          Low-bar funny introductions 🎙️👯
+        </h1>
+        <p class="mt-3 text-base sm:text-lg md:text-xl font-bold text-[#1e1e2e]/90 bg-white/85 inline-block px-4 py-2 rounded-2xl border-2 border-[#1e1e2e]">
+          For introducing friends and family, to each other or on a show. Don't use these on strangers or in formal settings.
+        </p>
+      </div>
+    </div>
+
+    <!-- Delivery Tip Banner with Cartoon Megaphone -->
+    <div class="mt-5 bg-[#4dabf7] toon-box rounded-2xl p-4 sm:px-6 flex items-center gap-4">
+      <div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 bg-[#ffd43b] toon-box-sm rounded-2xl flex items-center justify-center -rotate-6">
+        <!-- Cartoon Megaphone SVG -->
+        <svg class="w-8 h-8 text-[#1e1e2e]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 26H20L46 12V52L20 38H12C9.8 38 8 36.2 8 34V30C8 27.8 9.8 26 12 26Z" fill="#ff6b6b"/>
+          <path d="M20 38L24 52H17L13 38" fill="#ffffff"/>
+          <path d="M52 24C55 27 55 37 52 40"/>
+          <path d="M57 18C62 24 62 40 57 46"/>
+        </svg>
+      </div>
+      <div>
+        <span class="inline-block bg-[#1e1e2e] text-[#ffd43b] text-xs font-extrabold uppercase px-2.5 py-0.5 rounded-lg mr-2">
+          Pro Delivery Tip
+        </span>
+        <span class="font-extrabold text-[#1e1e2e] text-sm sm:text-base">
+          Deliver these completely deadpan with a warm smile right at the end. The contrast is what sells the joke!
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 mt-6">
+
+    <!-- Controls: Category Filter Tabs + Search + Favorites -->
+    <section class="mb-6 space-y-4">
+      <!-- Category Pills -->
+      <div id="categoryTabs" class="flex flex-wrap items-center gap-2.5">
+        <!-- Populated via JS -->
+      </div>
+
+      <!-- Search & Favorites Bar -->
+      <div class="flex flex-col sm:flex-row gap-3">
+        <div class="relative flex-1">
+          <span class="absolute left-4 top-1/2 -translate-y-1/2 text-lg">🔍</span>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search intros by keyword, vibe, or title..."
+            class="w-full pl-11 pr-10 py-3 bg-white toon-box-sm rounded-2xl font-bold text-[#1e1e2e] placeholder-[#1e1e2e]/50 focus:outline-none focus:bg-[#fff9db]"
+          />
+          <button id="clearSearchBtn" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-7 h-7 bg-[#ff6b6b] text-white font-bold rounded-full border-2 border-[#1e1e2e] text-xs items-center justify-center">
+            ✕
+          </button>
+        </div>
+
+        <button id="favoritesFilterBtn" class="toon-btn bg-white px-5 py-3 rounded-2xl font-extrabold flex items-center justify-center gap-2 shrink-0">
+          <span id="favFilterStar" class="text-lg">☆</span>
+          <span>Saved Favorites</span>
+          <span id="favCountBadge" class="bg-[#ffd43b] border-2 border-[#1e1e2e] text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Active Category Banner (shown when a specific category is selected) -->
+    <div id="categoryBanner" class="hidden mb-6 p-5 rounded-3xl toon-box">
+      <div class="flex items-start gap-3">
+        <span id="categoryBannerIcon" class="text-3xl"></span>
+        <div>
+          <h2 id="categoryBannerTitle" class="text-xl sm:text-2xl font-bold"></h2>
+          <p id="categoryBannerSubtitle" class="text-sm sm:text-base font-bold text-[#1e1e2e]/85 mt-0.5"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cards Container (Grouped by Category or Filtered List) -->
+    <div id="cardsContainer" class="space-y-10">
+      <!-- Populated via JS -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden bg-white toon-box-lg rounded-3xl p-10 text-center my-8">
+      <div class="text-5xl mb-3">🦗</div>
+      <h3 class="text-2xl font-bold mb-1">Nothing matches that filter!</h3>
+      <p class="font-bold text-[#1e1e2e]/75 mb-5">Even a low-bar intro needs something to work with.</p>
+      <button id="resetFiltersBtn" class="toon-btn bg-[#ffd43b] font-comic font-bold px-6 py-3 rounded-2xl">
+        Show All 20 Intros
+      </button>
+    </div>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-200">
+    <div class="bg-[#1e1e2e] text-[#ffd43b] border-3 border-[#ffd43b] shadow-[4px_4px_0px_#1e1e2e] font-comic font-bold px-5 py-3 rounded-2xl flex items-center gap-2 text-base">
+      <span>⚡</span>
+      <span id="toastMsg">COPIED!</span>
+    </div>
+  </div>
+
+  <script>
+    // ==========================================
+    // 1. DATA: Categories & All 20 Introductions
+    // ==========================================
+    const CATEGORIES = [
+      {
+        id: 'self-deprecation',
+        name: '1. Self-Deprecation',
+        shortName: 'Self-Deprecation',
+        tagline: 'Putting Yourself Below the Bar',
+        subtitle: 'These make you the punchline so the guest shines by contrast.',
+        color: '#ffd43b', // Sunny Yellow
+        badgeBg: '#fff3bf',
+        icon: '🤡'
+      },
+      {
+        id: 'deliberate-understatement',
+        name: '2. Deliberate Understatement',
+        shortName: 'Understatement',
+        tagline: 'Damning with Faint Praise',
+        subtitle: 'These frame genuine competence or warmth as a ridiculously low achievement.',
+        color: '#4dabf7', // Sky Blue
+        badgeBg: '#d0ebff',
+        icon: '🏆'
+      },
+      {
+        id: 'mock-skepticism',
+        name: '3. Mock Skepticism',
+        shortName: 'Mock Skepticism',
+        tagline: 'Playfully Questioning Their Credentials',
+        subtitle: "These pretend you aren't quite sure why they are qualified, even though everyone knows they are.",
+        color: '#ff6b6b', // Coral Pink
+        badgeBg: '#ffe3e3',
+        icon: '🧐'
+      },
+      {
+        id: 'reluctant-affection',
+        name: '4. Reluctant Affection',
+        shortName: 'Reluctant Affection',
+        tagline: 'Friendly Roasts & Faux-Indifference',
+        subtitle: 'Best for close friends or familiar guests, pretending you barely tolerate each other.',
+        color: '#51cf66', // Mint Green
+        badgeBg: '#d3f9d8',
+        icon: '🙄'
+      }
+    ];
+
+    const INTROS = [
+      // Category 1: Self-Deprecation
+      {
+        id: 1,
+        category: 'self-deprecation',
+        title: 'The Contrast',
+        template: 'I brought [Name] here today to raise the average IQ in this room by about forty points.'
+      },
+      {
+        id: 2,
+        category: 'self-deprecation',
+        title: 'The Adult in the Room',
+        template: "Meet [Name]—they are the reason I haven't completely ruined my life yet."
+      },
+      {
+        id: 3,
+        category: 'self-deprecation',
+        title: 'The Unqualified Host',
+        template: 'Every week I sit here and pretend to know what I’m talking about. Today, I brought in [Name] so at least one of us actually does.'
+      },
+      {
+        id: 4,
+        category: 'self-deprecation',
+        title: 'The Charity Case',
+        template: 'Please give a warm welcome to [Name], who clearly lost a bet and agreed to be here today.'
+      },
+      {
+        id: 5,
+        category: 'self-deprecation',
+        title: 'The Life Coach',
+        template: '[Friend A], meet [Friend B]. Whenever I’m about to make a terrible decision, they’re the voice of reason I actively ignore.'
+      },
+      {
+        id: 6,
+        category: 'self-deprecation',
+        title: 'The Technicality',
+        template: 'Technically, [Name] is a [Job Title]. Practically speaking, they’re the person who saves me whenever I need help.'
+      },
+
+      // Category 2: Deliberate Understatement
+      {
+        id: 7,
+        category: 'deliberate-understatement',
+        title: 'The Participation Trophy',
+        template: 'Our next guest is widely considered to be one of the top five people currently sitting at this table. Please welcome [Name].'
+      },
+      {
+        id: 8,
+        category: 'deliberate-understatement',
+        title: 'The Bare Minimum',
+        template: 'Meet [Name]. They showed up on time, they’re wearing shoes, and they’re actually pretty brilliant at [Topic].'
+      },
+      {
+        id: 9,
+        category: 'deliberate-understatement',
+        title: 'The Reluctant Endorsement',
+        template: 'If you had to pick one person to explain [Complex Topic] without putting you to sleep, [Name] is... certainly an option. Welcome, [Name].'
+      },
+      {
+        id: 10,
+        category: 'deliberate-understatement',
+        title: 'The Attendance Award',
+        template: 'Out of everyone I invited today, [Name] is easily the one who actually showed up. Please welcome them.'
+      },
+      {
+        id: 11,
+        category: 'deliberate-understatement',
+        title: 'The Tolerable Company',
+        template: 'Meet [Name]. In a world full of exhausting people, they are remarkably easy to be in a room with for an hour.'
+      },
+      {
+        id: 12,
+        category: 'deliberate-understatement',
+        title: 'The Baseline',
+        template: 'I’ve known [Name] for years, and I can say with complete confidence that they have never once been arrested in front of me. Welcome, [Name].'
+      },
+
+      // Category 3: Mock Skepticism
+      {
+        id: 13,
+        category: 'mock-skepticism',
+        title: 'The Google Search',
+        template: 'I didn’t have time to write a proper bio for [Name], so I just Googled them—and honestly, they seem fine. Welcome to the show.'
+      },
+      {
+        id: 14,
+        category: 'mock-skepticism',
+        title: 'The Disclaimer',
+        template: "I’d like to introduce [Name]. Everything they are about to say is legally considered 'an opinion,' so please don't sue us."
+      },
+      {
+        id: 15,
+        category: 'mock-skepticism',
+        title: 'The Unverified Claim',
+        template: 'According to [Name]’s LinkedIn—which I assume is at least 60% true—they are an expert in [Field]. Let’s find out.'
+      },
+      {
+        id: 16,
+        category: 'mock-skepticism',
+        title: 'The Low-Stakes Expert',
+        template: 'If you ever need someone to passionately argue about [Trivial Topic] for forty-five minutes with zero preparation, [Name] is undefeated.'
+      },
+
+      // Category 4: Reluctant Affection
+      {
+        id: 17,
+        category: 'reluctant-affection',
+        title: 'The Low-Maintenance Friend',
+        template: 'This is [Name]. We only talk once every six months, usually to send each other memes, which makes them basically my best friend.'
+      },
+      {
+        id: 18,
+        category: 'reluctant-affection',
+        title: 'The Survivalist',
+        template: 'Meet [Name]. Against all statistical odds and several questionable life choices in their twenties, they turned out remarkably well.'
+      },
+      {
+        id: 19,
+        category: 'reluctant-affection',
+        title: 'The Plus-One',
+        template: '[Friend A], this is [Friend B]. I couldn’t find anyone cooler to bring tonight, so we’re making the best of it.'
+      },
+      {
+        id: 20,
+        category: 'reluctant-affection',
+        title: 'The Backup Plan',
+        template: "When [First Choice Celebrity] wasn't available, and [Second Choice] hung up on me, [Name] bravely stepped into the breach."
+      }
+    ];
+
+    // ==========================================
+    // 2. APPLICATION STATE
+    // ==========================================
+    const state = {
+      selectedCategory: 'all',
+      searchQuery: '',
+      onlyFavorites: false,
+      favorites: new Set()
+    };
+
+    // Load saved favorites safely from localStorage
+    try {
+      const savedFavs = JSON.parse(localStorage.getItem('lowbar_favs') || '[]');
+      if (Array.isArray(savedFavs)) {
+        state.favorites = new Set(savedFavs);
+      }
+    } catch (e) {
+      // Ignore storage errors in sandboxed iframes
+    }
+
+    function persistState() {
+      try {
+        localStorage.setItem('lowbar_favs', JSON.stringify([...state.favorites]));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    // ==========================================
+    // 3. HELPER FUNCTIONS
+    // ==========================================
+    function escapeHTML(str) {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    // Converts template string into HTML with styled static placeholder chips
+    function renderTemplateHTML(template) {
+      const regex = /\[([^\]]+)\]/g;
+      let lastIndex = 0;
+      let html = '';
+      let match;
+
+      while ((match = regex.exec(template)) !== null) {
+        html += escapeHTML(template.slice(lastIndex, match.index));
+        const varKey = match[1];
+        html += `<span class="placeholder-chip">[${escapeHTML(varKey)}]</span>`;
+        lastIndex = regex.lastIndex;
+      }
+
+      html += escapeHTML(template.slice(lastIndex));
+      return html;
+    }
+
+    // Reliable Clipboard Copy using document.execCommand('copy')
+    function copyTextToClipboard(text, callback) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.left = '-9999px';
+      textarea.style.top = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+
+      try {
+        document.execCommand('copy');
+        if (callback) callback(true);
+      } catch (err) {
+        if (callback) callback(false);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMsg');
+      toastMsg.textContent = message;
+
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2100);
+    }
+
+    function getCategoryMeta(catId) {
+      return CATEGORIES.find(c => c.id === catId) || CATEGORIES[0];
+    }
+
+    function getFilteredIntros() {
+      return INTROS.filter(intro => {
+        if (state.selectedCategory !== 'all' && intro.category !== state.selectedCategory) {
+          return false;
+        }
+        if (state.onlyFavorites && !state.favorites.has(intro.id)) {
+          return false;
+        }
+        if (state.searchQuery.trim() !== '') {
+          const q = state.searchQuery.toLowerCase();
+          const titleMatch = intro.title.toLowerCase().includes(q);
+          const textMatch = intro.template.toLowerCase().includes(q);
+          return titleMatch || textMatch;
+        }
+        return true;
+      });
+    }
+
+    // ==========================================
+    // 4. RENDERING FUNCTIONS
+    // ==========================================
+    function renderCategoryTabs() {
+      const container = document.getElementById('categoryTabs');
+      const allActive = state.selectedCategory === 'all';
+
+      let html = `
+        <button
+          data-cat="all"
+          class="cat-tab toon-btn px-4 py-2.5 rounded-2xl font-comic font-bold text-sm sm:text-base flex items-center gap-2 ${allActive ? 'bg-[#1e1e2e] text-[#ffd43b]' : 'bg-white text-[#1e1e2e]'}"
+        >
+          <span>🎪</span>
+          <span>All 20 Intros</span>
+        </button>
+      `;
+
+      CATEGORIES.forEach(cat => {
+        const isActive = state.selectedCategory === cat.id;
+        html += `
+          <button
+            data-cat="${cat.id}"
+            style="background-color: ${isActive ? cat.color : '#ffffff'};"
+            class="cat-tab toon-btn px-4 py-2.5 rounded-2xl font-comic font-bold text-sm sm:text-base text-[#1e1e2e] flex items-center gap-2"
+          >
+            <span>${cat.icon}</span>
+            <span>${cat.shortName}</span>
+          </button>
+        `;
+      });
+
+      container.innerHTML = html;
+
+      container.querySelectorAll('.cat-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedCategory = btn.dataset.cat;
+          renderAll();
+        });
+      });
+    }
+
+    function createIntroCardHTML(intro) {
+      const cat = getCategoryMeta(intro.category);
+      const isFav = state.favorites.has(intro.id);
+      const formattedQuote = renderTemplateHTML(intro.template);
+
+      return `
+        <article class="toon-card toon-box bg-white rounded-3xl p-5 flex flex-col justify-between">
+          <div>
+            <!-- Top Row: Number Badge, Category Tag, Favorite Star -->
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span style="background-color: ${cat.color};" class="w-8 h-8 rounded-full border-2 border-[#1e1e2e] font-comic font-bold text-sm flex items-center justify-center shrink-0">
+                  #${intro.id}
+                </span>
+                <span style="background-color: ${cat.badgeBg};" class="border-2 border-[#1e1e2e] text-xs font-extrabold px-2.5 py-0.5 rounded-full">
+                  ${cat.icon} ${cat.shortName}
+                </span>
+              </div>
+
+              <button
+                type="button"
+                data-fav-id="${intro.id}"
+                aria-label="Favorite introduction"
+                class="fav-btn toon-btn w-9 h-9 rounded-xl flex items-center justify-center text-lg ${isFav ? 'bg-[#ffd43b]' : 'bg-[#fff9eb]'}"
+              >
+                ${isFav ? '⭐' : '☆'}
+              </button>
+            </div>
+
+            <!-- Intro Title -->
+            <h3 class="font-comic text-xl font-bold text-[#1e1e2e] mb-3">
+              ${escapeHTML(intro.title)}
+            </h3>
+
+            <!-- Comic Speech Bubble Quote -->
+            <div class="speech-bubble p-4 mb-6 text-base sm:text-[17px] font-bold leading-relaxed text-[#1e1e2e]">
+              “${formattedQuote}”
+            </div>
+          </div>
+
+          <!-- Bottom Action Bar -->
+          <div class="flex items-center justify-end pt-1">
+            <button
+              type="button"
+              data-copy-id="${intro.id}"
+              class="copy-btn toon-btn bg-[#51cf66] hover:bg-[#40c057] text-[#1e1e2e] font-comic font-bold text-sm px-4 py-2 rounded-xl flex items-center gap-1.5"
+            >
+              <span>📋</span>
+              <span class="copy-label">Copy</span>
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderCardsOnly() {
+      const container = document.getElementById('cardsContainer');
+      const emptyState = document.getElementById('emptyState');
+      const categoryBanner = document.getElementById('categoryBanner');
+      const filtered = getFilteredIntros();
+
+      // Update Favorites counter badge
+      document.getElementById('favCountBadge').textContent = state.favorites.size;
+      const favBtn = document.getElementById('favoritesFilterBtn');
+      const favStar = document.getElementById('favFilterStar');
+      if (state.onlyFavorites) {
+        favBtn.classList.remove('bg-white');
+        favBtn.classList.add('bg-[#ffd43b]');
+        favStar.textContent = '⭐';
+      } else {
+        favBtn.classList.add('bg-white');
+        favBtn.classList.remove('bg-[#ffd43b]');
+        favStar.textContent = '☆';
+      }
+
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        categoryBanner.classList.add('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+
+      // Show grouped sections if "All" is selected and no search/fav filter is narrowing into a flat list
+      if (state.selectedCategory === 'all' && !state.onlyFavorites && state.searchQuery.trim() === '') {
+        categoryBanner.classList.add('hidden');
+        container.innerHTML = CATEGORIES.map(cat => {
+          const catIntros = filtered.filter(i => i.category === cat.id);
+          if (catIntros.length === 0) return '';
+          return `
+            <section class="space-y-4">
+              <div style="background-color: ${cat.color};" class="toon-box rounded-3xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div class="flex items-start sm:items-center gap-3">
+                  <span class="text-3xl sm:text-4xl bg-white border-2 border-[#1e1e2e] w-12 h-12 rounded-2xl flex items-center justify-center shrink-0">
+                    ${cat.icon}
+                  </span>
+                  <div>
+                    <h2 class="font-comic text-xl sm:text-2xl font-bold text-[#1e1e2e]">
+                      ${cat.name} <span class="text-base sm:text-lg font-extrabold opacity-85">(${cat.tagline})</span>
+                    </h2>
+                    <p class="text-sm sm:text-base font-bold text-[#1e1e2e]/90">
+                      ${cat.subtitle}
+                    </p>
+                  </div>
+                </div>
+                <span class="self-start sm:self-center bg-white border-2 border-[#1e1e2e] px-3 py-1 rounded-full text-xs font-extrabold shrink-0">
+                  ${catIntros.length} Intros
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                ${catIntros.map(createIntroCardHTML).join('')}
+              </div>
+            </section>
+          `;
+        }).join('');
+      } else {
+        // Show single category banner if a specific category tab is chosen
+        if (state.selectedCategory !== 'all') {
+          const cat = getCategoryMeta(state.selectedCategory);
+          categoryBanner.style.backgroundColor = cat.color;
+          document.getElementById('categoryBannerIcon').textContent = cat.icon;
+          document.getElementById('categoryBannerTitle').textContent = `${cat.name} (${cat.tagline})`;
+          document.getElementById('categoryBannerSubtitle').textContent = cat.subtitle;
+          categoryBanner.classList.remove('hidden');
+        } else {
+          categoryBanner.classList.add('hidden');
+        }
+
+        container.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            ${filtered.map(createIntroCardHTML).join('')}
+          </div>
+        `;
+      }
+
+      bindCardEvents();
+    }
+
+    function renderAll() {
+      renderCategoryTabs();
+      renderCardsOnly();
+    }
+
+    // ==========================================
+    // 5. EVENT BINDINGS & INTERACTIONS
+    // ==========================================
+    function bindCardEvents() {
+      // Copy button click
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = Number(btn.dataset.copyId);
+          const intro = INTROS.find(i => i.id === id);
+          if (!intro) return;
+
+          copyTextToClipboard(intro.template, () => {
+            const label = btn.querySelector('.copy-label');
+            const origText = label.textContent;
+            label.textContent = 'COPIED!';
+            btn.classList.remove('bg-[#51cf66]');
+            btn.classList.add('bg-[#ffd43b]');
+            showToast(`Copied "${intro.title}"!`);
+
+            setTimeout(() => {
+              label.textContent = origText;
+              btn.classList.add('bg-[#51cf66]');
+              btn.classList.remove('bg-[#ffd43b]');
+            }, 1400);
+          });
+        });
+      });
+
+      // Favorite toggle click
+      document.querySelectorAll('.fav-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = Number(btn.dataset.favId);
+          if (state.favorites.has(id)) {
+            state.favorites.delete(id);
+            showToast('Removed from favorites');
+          } else {
+            state.favorites.add(id);
+            showToast('Saved to favorites ⭐');
+          }
+          persistState();
+          renderCardsOnly();
+        });
+      });
+    }
+
+    // ==========================================
+    // 6. INITIALIZATION ON DOM LOAD
+    // ==========================================
+    window.addEventListener('DOMContentLoaded', () => {
+      renderAll();
+
+      // Search Input
+      const searchInput = document.getElementById('searchInput');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+
+      searchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        if (state.searchQuery.length > 0) {
+          clearSearchBtn.classList.remove('hidden');
+          clearSearchBtn.classList.add('flex');
+        } else {
+          clearSearchBtn.classList.add('hidden');
+          clearSearchBtn.classList.remove('flex');
+        }
+        renderCardsOnly();
+      });
+
+      clearSearchBtn.addEventListener('click', () => {
+        state.searchQuery = '';
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        clearSearchBtn.classList.remove('flex');
+        renderCardsOnly();
+      });
+
+      // Favorites Filter Toggle
+      document.getElementById('favoritesFilterBtn').addEventListener('click', () => {
+        state.onlyFavorites = !state.onlyFavorites;
+        renderCardsOnly();
+      });
+
+      // Reset Filters from Empty State
+      document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+        state.selectedCategory = 'all';
+        state.searchQuery = '';
+        state.onlyFavorites = false;
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        renderAll();
+      });
+    });
+  </script>
+</body>
+</html>
